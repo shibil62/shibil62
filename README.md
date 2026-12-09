@@ -16,7 +16,7 @@
  
 ### 🧑‍💻 About Me
  
-- 🎓 First-year **Computer Science & Engineering** student
+- 🎓 Second-year **Computer Science & Engineering** student
 - 🔭 Currently building **[FocusFlow](https://github.com/shibil62/FocusFlow)**, an offline Windows productivity app (C# + WPF)
 - 🌱 Learning: Data Structures & Algorithms, Git, and web development
 - 🎯 Goal for 2027: contribute to open source and ship 3 real projects
