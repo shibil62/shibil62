@@ -2,25 +2,29 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi,%20I'm%20Shibil%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=CSE+Student+from+India+🇮🇳;Building+things+from+scratch;C%23+%7C+Java+%7C+Web+Development;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=2nd+Year+CSE+Student+from+India;Building+things+from+scratch;C%23+-+Java+-+Web+Development;Always+learning+something+new" alt="Typing SVG" />
 </p>
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+  <a href="mailto:shibilpa904@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://shibil62.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=shibil62&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS"/>
 </p>
+ 
+<!-- When you make a LinkedIn, put this line inside the badge row above, replacing YOUR-LINKEDIN:
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+-->
  
 ---
  
 ### 🧑‍💻 About Me
  
-- 🎓 Second-year **Computer Science & Engineering** student
+- 🎓 Second-year **Computer Science & Engineering** student from Kerala, India
 - 🔭 Currently building **[FocusFlow](https://github.com/shibil62/FocusFlow)**, an offline Windows productivity app (C# + WPF)
 - 🌱 Learning: Data Structures & Algorithms, Git, and web development
-- 🎯 Goal for 2027: contribute to open source and ship 3 real projects
-- ⚡ Fun fact: I started CS from zero because I genuinely love it
+- 🎯 Goal: contribute to open source and ship real, useful projects
+- 📫 Reach me at **shibilpa904@gmail.com**
+- ⚡ Fun fact: I started CS from zero, and I learn best by building
  
 ---
  
