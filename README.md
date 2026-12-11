@@ -1,4 +1,4 @@
-<h1 align="center">Shibil P A</h1>
+<h1 align="center">Shibil</h1>
  
 <p align="center">
   Computer Science student · Kerala, India
